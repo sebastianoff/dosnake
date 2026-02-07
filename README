@@ -1,2 +1,9 @@
 this is a very simple implementation of SNAKE GAME in DOS on pure x86 assembly.
 
+Buidling:
+nasm and dosbox must be installed. Run:
+
+
+make run
+
+
